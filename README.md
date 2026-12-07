@@ -23,10 +23,10 @@ I have a proven ability to work collaboratively in teams, take ownership of proj
 ## Featured Projects
 Here is some of the work I am most proud of:
 
-* **[FixITCity](link-to-repo):** A municipal fault reporting platform built with **C#, ASP.NET Core, and PostgreSQL**. Contributed to the backend API, database integration, and secure role-based access.
-* **[Medical Practice Management](link-to-repo):** A full-stack web application built with **C# and SQL Server** to digitize patient records and manage workflows.
-* **[Advanced Banking System](link-to-repo):** A secure **Python** simulation focusing on transaction processing, data persistence, and logical security.
-* **[Book Scraper](link-to-repo):** A **Python** data-acquisition script utilizing BeautifulSoup for web scraping and data structuring.
+* **[FixITCity]:** A municipal fault reporting platform built with **C#, ASP.NET Core, and PostgreSQL**. Contributed to the backend API, database integration, and secure role-based access.
+* **[Medical Practice Management]:** A full-stack web application built with **C# and SQL Server** to digitize patient records and manage workflows.
+* **[Advanced Banking System]:** A secure **Python** simulation focusing on transaction processing, data persistence, and logical security.
+* **[Book Scraper]:** A **Python** data-acquisition script utilizing BeautifulSoup for web scraping and data structuring.
 
 ---
 
