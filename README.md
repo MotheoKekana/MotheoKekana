@@ -1,55 +1,43 @@
-# 👋 Hi there, I'm Motheo Kekana!
+# Hi there, I'm Motheo Kekana! 
 
-🎓 Final-year Bachelor of IT student  
-💻 Passionate about Software Development & Data  
-📊 Aspiring Data Scientist | Data Analyst | Software Developer  
-
----
-
-## 👨‍💻 About Me
-I am a final-year IT student with a strong passion for building software solutions and working with data. I enjoy solving problems, learning new technologies, and turning ideas into practical applications.
-
-I am particularly interested in **Data Science, Data Analysis, and Software Development**, with a growing passion for working with databases using **MySQL**.
+ **Bachelor of Information Technology Graduate** from Nelson Mandela University (South Africa).
+ Passionate about Software Development, Data Analysis, and Emerging Technologies (AI & Cybersecurity).
 
 ---
 
-## 🚀 Skills & Technologies
-- 💻 Programming: C#, Java, Python  
-- 🗄️ Database: MySQL  
-- ⚙️ Tools: Git, GitHub, Visual Studio  
-- 🧠 Concepts: Object-Oriented Programming, Data Structures  
+## About Me
+I am a recent IT graduate with a strong foundation in software development, database design, and systems analysis. I enjoy solving complex problems, building full-stack applications, and translating business requirements into clean, scalable technical solutions. 
+
+I have a proven ability to work collaboratively in teams, take ownership of projects, and adapt quickly to new technologies. I am currently seeking opportunities as a **Software Developer, Business/Systems Analyst, or IT Support Specialist**.
 
 ---
 
-## 📚 Currently Learning
-- Data Analysis & Data Science concepts  
-- Advanced SQL and database design  
-- Software architecture & design patterns  
+## Tech Stack & Skills
+- **Languages:** C#, Python, SQL, JavaScript
+- **Frameworks & Libraries:** .NET, ASP.NET Core Web API, Entity Framework Core, React
+- **Databases:** Microsoft SQL Server, PostgreSQL, Supabase
+- **Tools & Concepts:** Git/GitHub, REST APIs, JWT Authentication, Object-Oriented Programming (OOP), Agile Methodologies
 
 ---
 
-## 🎯 Career Goals
-- Become a skilled Data Analyst / Data Scientist or Software Developer  
-- Work on real-world projects that solve meaningful problems  
-- Contribute to open-source projects  
-- Continuously grow and adapt in the tech field  
+## Featured Projects
+Here is some of the work I am most proud of:
+
+* **[FixITCity](link-to-repo):** A municipal fault reporting platform built with **C#, ASP.NET Core, and PostgreSQL**. Contributed to the backend API, database integration, and secure role-based access.
+* **[Medical Practice Management](link-to-repo):** A full-stack web application built with **C# and SQL Server** to digitize patient records and manage workflows.
+* **[Advanced Banking System](link-to-repo):** A secure **Python** simulation focusing on transaction processing, data persistence, and logical security.
+* **[Book Scraper](link-to-repo):** A **Python** data-acquisition script utilizing BeautifulSoup for web scraping and data structuring.
 
 ---
 
-## 📫 Connect With Me
-- Feel free to explore my repositories and reach out!
+## Currently Exploring
+- Cloud Technologies (AWS Certified)
+- AI & Cybersecurity (Authored a 15-page research paper on Agentic Multi-AI Orchestration)
+- Advanced Database Design & Process Optimization
 
-<!--
-**MotheoKekana/MotheoKekana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect With Me
+- **LinkedIn:** [Motheo Kekana](https://www.linkedin.com/in/motheo-k-20b967391/)
+- **Email:** 1motheokekana@gmail.com
+- Feel free to explore my repositories!
